@@ -5,6 +5,9 @@ First you need to do a [pull request](https://github.com/Waz0x/wallpaper_changer
 ```bash
 $ whoami
 ```
+Install dependencies:  
+- ImageMagick  
+
 Next clone the repo and execute the install script with this command:
 ```bash
 git clone https://github.com/Waz0x/wallpaper_changer.git; cd wallpaper_changer; ./install.sh
