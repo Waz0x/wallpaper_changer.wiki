@@ -13,3 +13,7 @@ and voila ! To use the application just type this in your terminal:
 ```bash
 $ wall_changer
 ```
+Currently supported graphical sessions:  
+[x]gnome
+[]xfce
+[]i3
