@@ -14,6 +14,6 @@ and voila ! To use the application just type this in your terminal:
 $ wall_changer
 ```
 Currently supported graphical sessions:  
-[x]gnome  
-[]xfce  
-[]i3  
+- [x] gnome  
+- [ ] xfce  
+- [ ] i3  
