@@ -7,6 +7,7 @@ $ whoami
 ```
 Install dependencies:  
 - ImageMagick  
+- feh
 
 Next clone the repo and execute the install script with this command:
 ```bash
